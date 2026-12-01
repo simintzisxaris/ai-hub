@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <Spinner
+            android:id="@+id/serviceSpinner"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackground"
+            android:spinnerMode="dropdown"
+            app:overlapAnchor="false" />
+
+        <ImageButton
+            android:id="@+id/btnStatusBar"
+            android:layout_width="36dp"
+            android:layout_height="24dp"
+            android:paddingStart="12dp"
+            android:paddingEnd="0dp"
+            android:background="@drawable/circle_button"
+            android:src="@drawable/ic_brightness"
+            android:scaleType="centerInside"
+            android:contentDescription="Toggle status bar appearance" />
+
+        <ImageButton
+            android:id="@+id/refreshButton"
+            android:layout_width="36dp"
+            android:layout_height="24dp"
+            android:paddingStart="12dp"
+            android:paddingEnd="0dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/refresh_description"
+            android:src="@drawable/ic_refresh"
+            app:tint="?attr/colorControlNormal" />
+
+        <ImageButton
+            android:id="@+id/clearDataButton"
+            android:layout_width="48dp"
+            android:layout_height="24dp"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/clear_data_description"
+            android:src="@drawable/ic_delete"
+            app:tint="?attr/colorControlNormal" />
+
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="?android:attr/listDivider" />
+
+    <WebView
+        android:id="@+id/webView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:importantForAutofill="no" />
+
+</LinearLayout>

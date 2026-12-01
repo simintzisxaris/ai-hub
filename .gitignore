@@ -1,0 +1,9 @@
+/build
+/.gradle
+/app/build
+/.idea
+/local.properties
+release.keystore
+*.apk
+*.idsig
+_patch_backups/

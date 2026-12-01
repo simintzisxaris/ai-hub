@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">AI Hub</string>
+
+    <string name="clear_data_description">Clear data</string>
+    <string name="clear_data_title">Clear data</string>
+    <string name="clear_data_message">Cookies, local storage, and the cache of all services will be deleted, and you will be signed out of all of them. Conversations stored by the providers will not be deleted.</string>
+    <string name="clear_data_confirm">Clear</string>
+    <string name="clear_data_done">Data cleared.</string>
+    <string name="refresh_description">Refresh page</string>
+    <string name="save_image_title">Save image</string>
+    <string name="save_image_message">Would you like to save this image?</string>
+    <string name="save_image_confirm">Save</string>
+</resources>
