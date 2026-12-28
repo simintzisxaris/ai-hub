@@ -1,9 +1,133 @@
-/build
-/.gradle
-/app/build
-/.idea
-/local.properties
-release.keystore
+
+# ==========================================
+# AI HUB ANDROID - GITIGNORE
+# ==========================================
+
+
+# ------------------------------------------
+# Android Studio / IntelliJ IDEA
+# ------------------------------------------
+
+.idea/
+*.iml
+*.ipr
+*.iws
+.navigation/
+
+
+# ------------------------------------------
+# Gradle
+# ------------------------------------------
+
+.gradle/
+.gradle-cache/
+
+# Build directories
+/build/
+/app/build/
+
+# Gradle generated files
+.gradle/
+
+
+# ------------------------------------------
+# Kotlin
+# ------------------------------------------
+
+.kotlin/
+
+
+# ------------------------------------------
+# Android SDK - local configuration
+# ------------------------------------------
+
+local.properties
+
+
+# ------------------------------------------
+# Android build outputs
+# ------------------------------------------
+
 *.apk
+*.aab
+*.ap_
 *.idsig
+*.dex
+*.class
+
+
+# ------------------------------------------
+# Signing keys and certificates
+# ------------------------------------------
+
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+*.cer
+*.crt
+
+# Signing configuration and passwords
+keystore.properties
+key.properties
+signing.properties
+
+
+# ------------------------------------------
+# Environment variables and secrets
+# ------------------------------------------
+
+.env
+.env.*
+!.env.example
+
+secrets/
+credentials/
+
+# Service account credentials
+service-account*.json
+*-credentials.json
+
+
+# ------------------------------------------
+# Native build outputs
+# ------------------------------------------
+
+.cxx/
+.externalNativeBuild/
+
+
+# ------------------------------------------
+# Temporary files and backups
+# ------------------------------------------
+
 _patch_backups/
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+*.rej
+*~
+*.swp
+*.swo
+
+
+# ------------------------------------------
+# Logs and diagnostic files
+# ------------------------------------------
+
+*.log
+*.hprof
+captures/
+
+
+# ------------------------------------------
+# Operating system files
+# ------------------------------------------
+
+.DS_Store
+Thumbs.db
+Desktop.ini
