@@ -1,7 +1,7 @@
 # AI Hub Android — Technical & Security Architecture Report
 
 **Package:** `io.github.simintzisxaris.aihub`  
-**Version:** `1.00` (`versionCode = 1`)  
+**Version:** `1.0.0` (`versionCode = 1`)  
 **Platform:** Android (`minSdk = 29`, `compileSdk = 37`, `targetSdk = 37`, Java 11)  
 **License:** Apache License 2.0  
 
